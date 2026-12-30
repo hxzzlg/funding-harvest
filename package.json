@@ -1,0 +1,1 @@
+{"description":"Delta-neutral funding-rate harvest bot for predicted.gg crypto (spot long + perp short)","engines":{"node":">=22"},"license":"MIT","name":"funding-harvest","private":true,"scripts":{"bind":"node bot/bind.mjs","bot":"node bot/bot.mjs","test":"node test/mock-test.mjs"},"type":"module","version":"1.0.0"}
